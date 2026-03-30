@@ -261,6 +261,21 @@ button[type="submit"]:hover{
 button[type="submit"]:active{
     transform: translateY(0);
 }
+.designed-by{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    left: 0;
+    text-decoration: none;
+    background: transparent;
+    color: #2d3436;
+    letter-spacing: 2px;
+    border: none;
+    font-size: 20px;
+    padding-right: 0;
+}
 
 @media (max-width: 900px) {
     .main-container{
